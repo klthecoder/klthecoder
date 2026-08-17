@@ -1,16 +1,27 @@
-## Hi there 👋
+# Hi, I'm Vedika 👋
 
-<!--
-**klthecoder/klthecoder** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Science graduate (B.Tech, 2026) and Python Developer, building things across the stack — from REST APIs to IoT automation systems.
 
-Here are some ideas to get you started:
+- 🔭 Currently building **PyTasker**, a Flask + SQLite REST API with full test coverage and CI
+- 🌱 Sharpening my backend and Python skills — APIs, data structures, and clean project structure
+- 👯 Open to collaborating on Python, backend, or automation/IoT projects
+- 💬 Ask me about Python, Flask, React, or full-stack web development
+- 📫 Reach me at vedikaofficiall@gmail.com
+- 🔗 [LinkedIn](https://www.linkedin.com/in/vedika-lundia-687454221/)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Tech Stack
+
+**Languages:** Python, JavaScript, Java, SQL
+**Backend:** Flask, Node.js, PHP, RESTful APIs, MySQL
+**Frontend:** React.js, HTML5, CSS3, Bootstrap, Angular
+**Tools:** Git, Docker, AWS, OpenCV, YOLOv8
+
+## 📌 Featured Projects
+
+- **[PyTasker](https://github.com/klthecoder/pytasker)** — REST API for task management (Flask, SQLite, 13 tests, CI via GitHub Actions)
+- **[Hospital Management System](https://github.com/klthecoder/Hospital-Mangaement-system)** — Full-stack hospital management app (PHP, MySQL)
+- **[Malicious URL Phishing Detection](https://github.com/klthecoder/Malicious-URL-Phishing-Detection-System)** — ML-based system to detect phishing URLs (Python)
+
+---
+
+⭐️ Thanks for stopping by — feel free to check out my pinned repos below.
