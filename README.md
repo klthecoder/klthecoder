@@ -11,9 +11,9 @@ Computer Science graduate (B.Tech, 2026) and Python Developer, building things a
 
 ## 🛠️ Tech Stack
 
-**Languages:** Python, JavaScript, Java, SQL
-**Backend:** Flask, Node.js, PHP, RESTful APIs, MySQL
-**Frontend:** React.js, HTML5, CSS3, Bootstrap, Angular
+**Languages:** Python, JavaScript, Java, SQL <br>
+**Backend:** Flask, Node.js, PHP, RESTful APIs, MySQL <br>
+**Frontend:** React.js, HTML5, CSS3, Bootstrap, Angular <br>
 **Tools:** Git, Docker, AWS, OpenCV, YOLOv8
 
 ## 📌 Featured Projects
